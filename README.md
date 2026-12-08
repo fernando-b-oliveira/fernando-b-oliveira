@@ -1,13 +1,7 @@
 # Olá, eu sou o Fernando B. Oliveira 👋
-### AI Builder | Python, Flutter, Automação & Integração ERP via API
+### Desenvolvedor Python, Flutter & Automação | Engenharia Mecânica (UCDB)
 
-Desenvolvedor focado em transformar **Agentes de IA**, **Machine Learning**, **APIs de ERP em tempo real** e aplicações **Python / Flutter / Web** em ferramentas operacionais com ganho real de produtividade.
-
----
-
-### 🤖 Agentes de IA & Ecossistema LLM
-- **Orquestração & Coding Agents:** **Google Antigravity**, **Claude Code** e **OpenCode + NVIDIA Nemotron** (modelos locais)
-- **Modelos & Visão:** **Google Gemini** (Vision / Multimodal) e pipelines **Spec-Driven Development (SDD)**
+Desenvolvedor focado em resolver problemas operacionais reais com **arquitetura simples e modular**, **APIs de ERP (OData/REST) em tempo real**, **Machine Learning** e **visão computacional**. Utilizo ferramentas modernas (incluindo agentes de IA como aceleradores de produtividade) dentro de fluxos disciplinados com especificação clara, código limpo e testes automatizados.
 
 ---
 
@@ -24,12 +18,14 @@ Desenvolvedor focado em transformar **Agentes de IA**, **Machine Learning**, **A
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
+*Fluxo de engenharia apoiado por Google Gemini, Claude Code, Google Antigravity e modelos locais (Nemotron).*
+
 ---
 
 ### 🏆 Projetos em Destaque
 
 #### 📱 [Aplicativo Mobile de Operação em Campo (Flutter + API ERP)](https://github.com/fernando-b-oliveira/App_Operacao_Campo_Flutter)
-App Android multiplataforma em **Flutter/Dart** (\Dio\, \Geolocator\, \InAppWebView\) integrado diretamente ao **ERP corporativo via APIs OData/REST**, funcionando como painel operacional que puxa e sincroniza ordens de serviço em tempo real em campo, com testes automatizados e build Release ofuscado.
+App Android multiplataforma em **Flutter/Dart** (`Dio`, `Geolocator`, `InAppWebView`) integrado diretamente ao **ERP corporativo via APIs OData/REST**, com motor de sincronização offline-first (`SyncEngine` + `SerialAsyncLock`) e suíte de testes automatizados (`flutter_test`).
 
 #### 🧩 [Extensão Operacional & Painel Mobile 4G (ERP em Tempo Real via API)](https://github.com/fernando-b-oliveira/Extensao_Operacional_ERP_Mobile)
 Extensão web (**Manifest V3**) e painel mobile que consomem **APIs do ERP em tempo real** para exibir painéis operacionais de acompanhamento, fila de ordens de serviço e apontamentos em campo via 4G com cache local resiliente e sincronização bidirecional.
@@ -41,19 +37,13 @@ Pipeline reproduzível em Python (**Scikit-Learn / Pandas**) correlacionando mai
 Aplicação web responsiva em HTML5/JavaScript com geolocalização (**GPS**) em tempo real, cálculo de proximidade a redes/dutos subterrâneos e geração padronizada de avisos de obra.
 
 #### 🔍 [Mapeador Automático de APIs OData/REST](https://github.com/fernando-b-oliveira/Mapeador_APIs_OData_ERP)
-Ferramenta concorrente em Python (somente leitura) que varre mais de **5.200 projeções \\** de ERP e gera um catálogo local pesquisável em HTML com schemas, chaves e amostras.
-
-#### 🕸️ [Sincronizador de Memória & Grafo Unificado para Agentes de IA](https://github.com/fernando-b-oliveira/Sincronizador_Memoria_Grafo_IA)
-Indexador em Python que consolida históricos de sessões do **Claude Code** e **Google Antigravity** e reconecta automaticamente o grafo de conhecimento no Obsidian (\graph.json\) para preservar decisões técnicas entre projetos.
+Ferramenta concorrente em Python (somente leitura) que varre mais de **5.200 projeções `$metadata`** de ERP e gera um catálogo local pesquisável em HTML com schemas, chaves e amostras.
 
 #### 🌉 [Ponte HTTPS Portátil para Acesso Móvel a APIs Internas](https://github.com/fernando-b-oliveira/Ponte_HTTPS_Acesso_Remoto_ERP)
 Túnel HTTPS portátil em Python para roteamento seguro de requisições móveis 4G/5G até APIs internas de ERP mantendo autenticação individual.
 
-#### 🤖 [Assistente de IA Local & Copiloto de Código (Nemotron)](https://github.com/fernando-b-oliveira/Assistente_IA_Local_Nemotron)
-Aplicação Python integrando modelos **NVIDIA Nemotron / OpenCode** para assistência de código e automação local com privacidade de dados.
-
-#### 🎨 [CAD Tag Vision (Gemini Vision + CAD)](https://github.com/fernando-b-oliveira/Automacao_criador_de_tags)
-Aplicação desktop integrando **Google Gemini Vision** para extração de dados técnicos em imagens/PDFs ruidosos com cruzamento analítico em plantas AutoCAD (\.DXF\) por setor.
+#### 🤖 [CAD Tag Vision (Gemini Vision + CAD)](https://github.com/fernando-b-oliveira/Automacao_criador_de_tags)
+Aplicação desktop integrando **Google Gemini Vision** para extração de dados técnicos em imagens/PDFs ruidosos com cruzamento analítico em plantas AutoCAD (`.DXF`) por setor.
 * **Impacto:** Economia de ~15 a 20 horas mensais na catalogação técnica de ativos.
 
 #### 📊 [Centro de Comando & Dashboard Operacional](https://github.com/fernando-b-oliveira/Automacao_Dashboard_Operacional_CGR)
@@ -61,7 +51,7 @@ Painel executivo em tempo real em **Streamlit e Plotly Express**, com múltiplos
 * **Impacto:** Eliminou 3 a 4 horas semanais de consolidação manual de planilhas.
 
 #### 📐 [CAD Tag Generator (OCR & Matching Espacial)](https://github.com/fernando-b-oliveira/Automacao_Gerador_TAGs_DXF)
-Motor de alta performance que lê ordens de serviço via **PyMuPDF / PaddleOCR** e executa algoritmos ponto-em-polígono sobre \.dxf\ em modo headless (sem abrir o AutoCAD).
+Motor de alta performance que lê ordens de serviço via **PyMuPDF / PaddleOCR** e executa algoritmos ponto-em-polígono sobre `.dxf` em modo headless (sem abrir o AutoCAD).
 * **Impacto:** Reduziu o tempo por documento de 15 minutos para menos de 3 segundos.
 
 #### 🌐 [Web-to-Desktop Data Bridge](https://github.com/fernando-b-oliveira/Automacao_Extensao_IFS2)
