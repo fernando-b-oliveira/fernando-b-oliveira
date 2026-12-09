@@ -36,7 +36,7 @@ Relatório A3 completo com diagnóstico no Gemba, cronometragem por etapa, Ishik
 Implementação técnica do Case A3 acima: leitura estritamente *read-only* de plantas `.DXF` e algoritmo ponto-em-polígono sem abrir o AutoCAD.
 
 #### 📊 [Gestão à Vista & Dashboard Operacional](https://github.com/fernando-b-oliveira/Automacao_Dashboard_Operacional_CGR)
-Painel de KPIs operacionais em tempo real (**Streamlit / Plotly**) com modo TV para acompanhamento diário de indicadores (backlog, status e priorização).
+Painel de Gestão à Vista em **Streamlit / Plotly** (versão pública de demonstração com dados sintéticos e modo TV); a versão interna acompanha backlog de OS, status de preventivas/corretivas e tempo de atendimento.
 * **Impacto:** eliminação de **3 a 4 horas semanais** de consolidação manual de planilhas.
 
 #### 📱 [Trabalho Padrão Digital em Campo (Flutter + API ERP)](https://github.com/fernando-b-oliveira/App_Operacao_Campo_Flutter)
