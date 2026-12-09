@@ -29,14 +29,14 @@ Profissional de perfil híbrido unindo **engenharia prática de campo e manuten�
 ### 🏆 Cases de Melhoria Contínua & Projetos Aplicados
 
 #### 📋 [Case A3 (Lean / PDCA) — Eliminação de Retrabalho na Geração de TAGs (.DXF)](https://github.com/fernando-b-oliveira/Case_A3_Melhoria_Continua_TAGs)
-Relatório A3 completo com diagnóstico no Gemba, cronometragem antes/depois, Ishikawa + 5 Porquês e padronização do fluxo de catalogação técnica em AutoCAD.
-* **Impacto medido:** redução de **12–15 min para <3 segundos/documento** (**~15–20 h/mês** liberadas) e eliminação de erros de classificação de setor.
+Relatório A3 completo com diagnóstico no Gemba, cronometragem por etapa, Ishikawa + 5 Porquês e padronização do fluxo de catalogação técnica em AutoCAD.
+* **Impacto medido:** ciclo manual de **12–15 min/doc** reduzido para **<3 s de processamento (~15–20 s com conferência)** em volume de **70–90 docs/mês** (**~15–20 h/mês** liberadas).
 
 #### 📐 [CAD Tag Generator — Motor Headless de Matching Espacial (.DXF + OCR)](https://github.com/fernando-b-oliveira/Automacao_Gerador_TAGs_DXF)
-Implementação técnica do Case A3 acima: leitura *read-only* de plantas `.DXF` e algoritmo ponto-em-polígono sem abrir o AutoCAD.
+Implementação técnica do Case A3 acima: leitura estritamente *read-only* de plantas `.DXF` e algoritmo ponto-em-polígono sem abrir o AutoCAD.
 
 #### 📊 [Gestão à Vista & Dashboard Operacional](https://github.com/fernando-b-oliveira/Automacao_Dashboard_Operacional_CGR)
-Painel de KPIs operacionais em tempo real (**Streamlit / Plotly**) com modo TV para acompanhamento diário de indicadores.
+Painel de KPIs operacionais em tempo real (**Streamlit / Plotly**) com modo TV para acompanhamento diário de indicadores (backlog, status e priorização).
 * **Impacto:** eliminação de **3 a 4 horas semanais** de consolidação manual de planilhas.
 
 #### 📱 [Trabalho Padrão Digital em Campo (Flutter + API ERP)](https://github.com/fernando-b-oliveira/App_Operacao_Campo_Flutter)
@@ -44,9 +44,6 @@ Aplicativo mobile construído após acompanhamento em campo (Gemba) para padroni
 
 #### 🧪 [Estudo Exploratório: ML & Otimização de Alarmes SCADA](https://github.com/fernando-b-oliveira/ML_Otimizacao_Alarmes_SCADA)
 *Protótipo analítico (estudo exploratório)* correlacionando séries históricas de telemetria SCADA, manutenção e clima para investigar causas de alarmes falsos (*chattering*).
-
-#### 🤖 [CAD Tag Vision — Módulo Auxiliar para Documentos Ruidosos](https://github.com/fernando-b-oliveira/Automacao_criador_de_tags)
-Camada auxiliar com visão computacional para extração de dados técnicos em imagens/PDFs ruidosos no fluxo de catalogação em AutoCAD.
 
 ---
 
